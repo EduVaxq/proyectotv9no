@@ -1,0 +1,10 @@
+<resources>
+    <style name="Theme.Nefis" parent="@style/Theme.Leanback">
+        <item name="android:windowAllowEnterTransitionOverlap">true</item>
+        <item name="android:windowAllowReturnTransitionOverlap">true</item>
+        <item name="android:colorPrimary">@color/lalotv_yellow_orange</item>
+        <item name="android:windowBackground">@color/lalotv_black</item>
+        <item name="defaultBrandColor">@color/lalotv_yellow_orange</item>
+        <item name="defaultBrandColorDark">@color/lalotv_yellow_orange_dark</item>
+    </style>
+</resources>
